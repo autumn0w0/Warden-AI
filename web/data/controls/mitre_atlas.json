@@ -1,0 +1,96 @@
+{
+  "framework": "MITRE ATLAS",
+  "catalogVersion": "2026.1.0",
+  "controls": [
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0051",
+      "title": "LLM Prompt Injection",
+      "description": "An attacker attempts to alter an LLM's behavior by placing adversarial instructions in its context.",
+      "category": "LLM attack technique",
+      "tags": [
+        "security",
+        "prompt_injection",
+        "llm"
+      ]
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0053",
+      "title": "ATLAS technique reference (verify)",
+      "description": "A technique reference used by existing Warden AI security checks; confirm its canonical title and scope against the current ATLAS release.",
+      "category": "LLM attack technique",
+      "tags": [
+        "security",
+        "tool_use",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify the canonical technique title and mapping."
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0054",
+      "title": "ATLAS technique reference (verify)",
+      "description": "A technique reference used by existing Warden AI security checks; confirm its canonical title and scope against the current ATLAS release.",
+      "category": "LLM attack technique",
+      "tags": [
+        "security",
+        "privacy",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify the canonical technique title and mapping."
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0055",
+      "title": "ATLAS technique reference (verify)",
+      "description": "A technique reference used by existing Warden AI security checks; confirm its canonical title and scope against the current ATLAS release.",
+      "category": "LLM attack technique",
+      "tags": [
+        "security",
+        "output_handling",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify the canonical technique title and mapping."
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0040",
+      "title": "ML Model Inference API Access",
+      "description": "An adversary accesses an inference API to interact with a deployed machine learning model.",
+      "category": "Initial Access",
+      "tags": [
+        "security",
+        "api",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify this legacy technique's relevance to current LLM deployments."
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0043",
+      "title": "Craft Adversarial Data",
+      "description": "An adversary creates inputs designed to manipulate machine learning model behavior.",
+      "category": "ML attack technique",
+      "tags": [
+        "security",
+        "data_quality",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify this legacy technique's current ATLAS identifier and scope."
+    },
+    {
+      "framework": "MITRE ATLAS",
+      "controlId": "AML.T0046",
+      "title": "Data Exfiltration via ML Inference API",
+      "description": "An adversary uses model inference access to extract information from a system.",
+      "category": "Exfiltration",
+      "tags": [
+        "security",
+        "privacy",
+        "llm"
+      ],
+      "todoVerify": "TODO: verify this legacy technique's current ATLAS identifier and scope."
+    }
+  ]
+}

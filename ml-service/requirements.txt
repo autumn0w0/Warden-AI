@@ -1,0 +1,13 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+pydantic>=2.0.0
+pytest>=7.0.0
+ruff>=0.0.280
+pandas
+numpy
+scikit-learn
+shap
+python-multipart
+pytest-cov
+httpx
+pyyaml

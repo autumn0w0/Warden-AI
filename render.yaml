@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: wardenai-ml-service
+    runtime: docker
+    rootDir: ml-service
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    plan: starter
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: ALLOW_MODEL_LOAD
+        value: "false"
+      - key: LLM_MODE
+        value: mock
+      - key: ML_SERVICE_API_KEY
+        sync: false
+      - key: M3_SERVICE_TOKEN
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: ALLOWED_TRANSFER_ORIGINS
+        sync: false

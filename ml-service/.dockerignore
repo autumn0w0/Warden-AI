@@ -1,0 +1,29 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Tests and local docs
+tests/
+README.md
+.gitkeep
+
+# Secrets and local environment files
+.env
+.env.*
+
+# Local datasets and serialized model artifacts
+*.csv
+*.joblib
+*.pkl
+*.onnx
+
+# VCS
+.git/
+.gitignore

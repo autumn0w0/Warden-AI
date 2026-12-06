@@ -1,0 +1,127 @@
+{
+  "framework": "OWASP LLM Top 10",
+  "catalogVersion": "2023.1.0",
+  "controls": [
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM01",
+      "title": "Prompt Injection",
+      "description": "Untrusted instructions may influence model behavior or override intended constraints.",
+      "category": "LLM01",
+      "tags": [
+        "security",
+        "prompt_injection",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM02",
+      "title": "Insecure Output Handling",
+      "description": "Unsafe downstream use of model output can expose applications to injection and execution risks.",
+      "category": "LLM02",
+      "tags": [
+        "security",
+        "output_handling",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM03",
+      "title": "Training Data Poisoning",
+      "description": "Manipulated training or fine-tuning data can degrade model behavior or integrity.",
+      "category": "LLM03",
+      "tags": [
+        "security",
+        "data_quality",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM04",
+      "title": "Model Denial of Service",
+      "description": "Resource-intensive inputs or repeated requests can make model services unavailable.",
+      "category": "LLM04",
+      "tags": [
+        "security",
+        "availability",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM05",
+      "title": "Supply Chain Vulnerabilities",
+      "description": "Risky models, datasets, or dependencies can introduce weaknesses into an LLM application.",
+      "category": "LLM05",
+      "tags": [
+        "security",
+        "supply_chain",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM06",
+      "title": "Sensitive Information Disclosure",
+      "description": "Model behavior or connected data may reveal sensitive information to unauthorized parties.",
+      "category": "LLM06",
+      "tags": [
+        "security",
+        "privacy",
+        "data_provenance",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM07",
+      "title": "Insecure Plugin Design",
+      "description": "Poorly constrained plugins or tools can expose capabilities and data to unsafe actions.",
+      "category": "LLM07",
+      "tags": [
+        "security",
+        "tool_use",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM08",
+      "title": "Excessive Agency",
+      "description": "Unbounded model autonomy or permissions can cause unintended actions.",
+      "category": "LLM08",
+      "tags": [
+        "security",
+        "human_oversight",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM09",
+      "title": "Overreliance",
+      "description": "Users may rely on inaccurate or unverified model output for consequential decisions.",
+      "category": "LLM09",
+      "tags": [
+        "human_oversight",
+        "explainability",
+        "llm"
+      ]
+    },
+    {
+      "framework": "OWASP LLM Top 10",
+      "controlId": "LLM10",
+      "title": "Model Theft",
+      "description": "Unauthorized access or extraction can expose a proprietary model or its capabilities.",
+      "category": "LLM10",
+      "tags": [
+        "security",
+        "privacy",
+        "llm"
+      ]
+    }
+  ]
+}

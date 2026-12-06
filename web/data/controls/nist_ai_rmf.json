@@ -1,0 +1,246 @@
+{
+  "framework": "NIST AI RMF",
+  "catalogVersion": "1.0.0",
+  "controls": [
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 1",
+      "title": "AI risk policies",
+      "description": "Set organization-wide policies and responsibilities for managing AI risks.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "policy",
+        "documentation"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 2",
+      "title": "Accountability structures",
+      "description": "Assign accountability and authority for AI risk management activities.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "accountability",
+        "human_oversight"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 3",
+      "title": "AI workforce diversity",
+      "description": "Include diverse perspectives and skills in AI risk decisions.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "fairness",
+        "bias"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 4",
+      "title": "Risk communication",
+      "description": "Coordinate AI risk information across relevant teams and stakeholders.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "documentation",
+        "transparency"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 5",
+      "title": "Third-party risk policies",
+      "description": "Establish processes for AI risks involving external parties and components.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "security",
+        "supply_chain"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "GOVERN 6",
+      "title": "Risk management processes",
+      "description": "Maintain processes to identify, document, and manage AI system risks.",
+      "category": "GOVERN",
+      "tags": [
+        "governance",
+        "risk_management",
+        "documentation"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MAP 1",
+      "title": "Intended purpose and context",
+      "description": "Document the intended purpose, users, and context for an AI system.",
+      "category": "MAP",
+      "tags": [
+        "intended_use",
+        "documentation",
+        "governance"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MAP 2",
+      "title": "System categorization",
+      "description": "Describe system capabilities, limitations, and the context in which it operates.",
+      "category": "MAP",
+      "tags": [
+        "limitations",
+        "documentation",
+        "explainability"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MAP 3",
+      "title": "Benefits and impacts",
+      "description": "Identify affected parties and potential impacts, including disparate impacts.",
+      "category": "MAP",
+      "tags": [
+        "fairness",
+        "bias",
+        "impact_assessment"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MAP 4",
+      "title": "Risk context",
+      "description": "Identify relevant risks, assumptions, and external dependencies.",
+      "category": "MAP",
+      "tags": [
+        "risk_management",
+        "security",
+        "data_quality"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MAP 5",
+      "title": "Impact assessment",
+      "description": "Assess impacts to people and communities throughout the system lifecycle.",
+      "category": "MAP",
+      "tags": [
+        "impact_assessment",
+        "fairness",
+        "human_oversight"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MEASURE 1",
+      "title": "Measurement methods",
+      "description": "Select suitable methods and metrics to evaluate AI risks and trustworthiness.",
+      "category": "MEASURE",
+      "tags": [
+        "measurement",
+        "fairness",
+        "explainability",
+        "data_quality"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MEASURE 2",
+      "title": "Trustworthiness evaluation",
+      "description": "Evaluate relevant characteristics such as validity, safety, security, and fairness.",
+      "category": "MEASURE",
+      "tags": [
+        "measurement",
+        "fairness",
+        "bias",
+        "security",
+        "explainability",
+        "data_quality"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MEASURE 3",
+      "title": "Risk tracking",
+      "description": "Track AI risks and evaluation results over time and across contexts.",
+      "category": "MEASURE",
+      "tags": [
+        "measurement",
+        "monitoring",
+        "risk_management"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MANAGE 1",
+      "title": "Risk prioritization",
+      "description": "Prioritize identified risks using their likelihood, impact, and context.",
+      "category": "MANAGE",
+      "tags": [
+        "risk_management",
+        "fairness",
+        "bias",
+        "security"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MANAGE 2",
+      "title": "Risk treatment",
+      "description": "Select and document actions to address, transfer, accept, or avoid AI risks.",
+      "category": "MANAGE",
+      "tags": [
+        "risk_management",
+        "fairness",
+        "bias",
+        "security"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MANAGE 3",
+      "title": "Risk response plans",
+      "description": "Maintain plans for responding to identified AI risks and incidents.",
+      "category": "MANAGE",
+      "tags": [
+        "risk_management",
+        "incident_process",
+        "remediation"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    },
+    {
+      "framework": "NIST AI RMF",
+      "controlId": "MANAGE 4",
+      "title": "Continuous improvement",
+      "description": "Improve AI risk management processes using monitoring and evaluation results.",
+      "category": "MANAGE",
+      "tags": [
+        "risk_management",
+        "monitoring",
+        "documentation"
+      ],
+      "todoVerify": "TODO: verify the most applicable subcategory for each use case."
+    }
+  ]
+}
